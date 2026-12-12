@@ -1,15 +1,24 @@
 # BrandGuard AI
 
+# BrandGuard AI
+
 **Intelligent Brand Governance | CodeNexus India 2026 — Round 2**
+
+[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen?style=for-the-badge)](https://brand-guard-ai-platform.vercel.app/)
+[![Backend API](https://img.shields.io/badge/Backend-FastAPI-009688?style=for-the-badge)](https://brandguard-ai-platform.onrender.com/docs)
+[![Frontend](https://img.shields.io/badge/Frontend-Vercel-black?style=for-the-badge)](https://brand-guard-ai-platform.vercel.app/)
 
 BrandGuard AI is a web-based brand-content compliance prototype. It helps teams compare draft content against uploaded brand guidelines, identify configured terminology and claim violations, understand why a finding was raised, and download a compliance report for human review.
 
-> **Live application:** https://brand-guard-ai-platform-dgt1375ui-aditya-tiwari5.vercel.app/  
-> **Backend API:** https://brandguard-ai-platform.onrender.com  
-> **Interactive API documentation:** https://brandguard-ai-platform.onrender.com/docs  
-> **Backend health:** https://brandguard-ai-platform.onrender.com/health  
+> **Live application:** https://brand-guard-ai-platform.vercel.app/
+>
+> **Backend API:** https://brandguard-ai-platform.onrender.com
+>
+> **Interactive API documentation:** https://brandguard-ai-platform.onrender.com/docs
+>
+> **Backend health:** https://brandguard-ai-platform.onrender.com/health
+>
 > **Source repository:** https://github.com/adityatiwari8603-sys/BrandGuard-AI-Platform
-
 ## 1. Problem
 
 Organisations publish content through employees, agencies and AI-assisted tools. Different contributors can unintentionally use unapproved product names, outdated facts or unsupported promotional claims. These inconsistencies can weaken brand trust and create compliance risk.
